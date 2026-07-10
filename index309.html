@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shark Tank Mobile - Unlimited Freedom for Life</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Impact&family=Roboto:wght@400;700&display=swap');
+        body { font-family: 'Roboto', sans-serif; margin: 0; background: linear-gradient(135deg, #001f3f, #0074D9); color: white; }
+        header { background: #FF4136; padding: 20px; text-align: center; position: relative; overflow: hidden; }
+        .shark { position: absolute; font-size: 60px; animation: swim 15s infinite linear; opacity: 0.8; }
+        @keyframes swim { 0% { transform: translateX(-150px) rotate(-10deg); } 100% { transform: translateX(110vw) rotate(10deg); } }
+        h1 { font-family: 'Impact', sans-serif; font-size: 3.5em; margin: 0; text-shadow: 4px 4px #001f3f; letter-spacing: 2px; }
+        .hero { text-align: center; padding: 120px 20px; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://picsum.photos/id/1015/1920/1080') no-repeat center/cover; }
+        .cta { background: #FFDC00; color: #001f3f; padding: 18px 50px; font-size: 1.6em; border: none; border-radius: 50px; cursor: pointer; font-weight: bold; transition: all 0.3s; box-shadow: 0 8px 0 #ccac00; }
+        .cta:hover { transform: translateY(-4px); box-shadow: 0 12px 0 #ccac00; }
+        .products { padding: 60px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto; }
+        .card { background: white; color: #001f3f; border-radius: 20px; overflow: hidden; box-shadow: 0 15px 30px rgba(0,0,0,0.4); transition: all 0.4s; }
+        .card:hover { transform: scale(1.08) rotate(1deg); box-shadow: 0 20px 40px rgba(255, 220, 0, 0.3); }
+        .card img { width: 100%; height: 220px; object-fit: cover; }
+        .card-content { padding: 25px; }
+        .highlight { color: #FFDC00; font-weight: bold; }
+        footer { text-align: center; padding: 40px; background: #001f3f; font-size: 0.9em; }
+        .sharks { display: flex; justify-content: center; gap: 30px; font-size: 50px; margin: 20px 0; animation: float 3s infinite alternate; }
+        @keyframes float { from { transform: translateY(0); } to { transform: translateY(-15px); } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="shark" style="top: 10px;">🦈</div>
+        <div class="shark" style="top: 40px; animation-delay: 4s;">🦈</div>
+        <div class="shark" style="top: 20px; animation-delay: 8s;">🦈</div>
+        <h1>SHARK TANK MOBILE</h1>
+        <p style="font-size:1.3em; margin:10px;">Real Entrepreneurs. Sweet Connections. Unlimited Mobile for Life.</p>
+    </header>
+
+    <section class="hero">
+        <h2 style="font-size:3em;">Buy Once. Unlimited Forever. Never Pay Again.</h2>
+        <p style="font-size:1.5em; max-width:700px; margin:20px auto;">We’re not scammers — just hustlers like you with direct connections to score you the best deal on unlimited talk, text & essential data. One-time purchase. Lifetime freedom.</p>
+        <button class="cta" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">GET YOUR SIM – I'M IN! →</button>
+    </section>
+
+    <section id="products" class="products">
+        <div class="card">
+            <img src="https://picsum.photos/id/201/600/300" alt="Physical SIM">
+            <div class="card-content">
+                <h3>Physical Shark SIM Card</h3>
+                <p><strong class="highlight">$16 ONE-TIME</strong><br>
+                Unlimited nationwide talk & text for life. Essential data included. No monthly bills, no contracts, no recurring charges. Buy once and you're set forever.</p>
+                <button class="cta" style="width:100%; margin-top:15px;">BUY NOW – SEAL THE DEAL!</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="sharks">🦈 🦈 🦈 🦈 🦈</div>
+
+    <footer>
+        <p><strong>Shark Tank Mobile</strong> – Legit entrepreneurs bringing you premium TextNow physical SIMs through our connections. Not affiliated with ABC's Shark Tank or TextNow. Service terms apply.</p>
+        <p>© 2026 | One Time. Unlimited Life. Swim with the Sharks.</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.cta').forEach(btn => {
+            btn.addEventListener('click', () => {
+                alert("🎉 Deal closed! $16 one-time payment for lifetime unlimited service. (Connect your checkout here – e.g. Stripe/PayPal)");
+            });
+        });
+    </script>
+</body>
+</html>
